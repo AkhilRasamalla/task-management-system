@@ -1,35 +1,35 @@
-# Task Management System
+ 🗂️ Task Management System
 
-A simple and clean task management web application built using React.  
-The application allows users to organize and manage tasks through a fast, responsive, and user-friendly interface.
+A clean and simple task management web application built using React.  
+It helps users organize and manage tasks through a fast, responsive, and user-friendly interface ✨
 
-## Live Demo
+## 🔗 Live Demo
 https://akhil-task-management.netlify.app
 
-## Features
+## 🚀 Features
 - Create, view, and manage tasks
 - Clean and responsive UI
 - Single Page Application (SPA)
-- Fast build and development workflow
+- Fast development and build workflow
 
-## Tech Stack
-- React
-- Vite
-- JavaScript
-- Tailwind CSS
-- Netlify (Deployment)
+## 🛠️ Tech Stack
+- ⚛️ React
+- ⚡ Vite
+- 🧠 JavaScript
+- 🎨 Tailwind CSS
+- 🌐 Netlify (Deployment)
 
-## Getting Started
+## 📦 Getting Started
 
-### Prerequisites
+### ✅ Prerequisites
 - Node.js (v16 or later)
 - npm
 
-### Installation
+### 📥 Installation
 1. Clone the repository:
    ```bash
    git clone https://github.com/akhilrasamalla/task-management-system.git
-Navigate to the project directory:
+Navigate to the project folder:
 
 bash
 Copy code
@@ -39,25 +39,25 @@ Install dependencies:
 bash
 Copy code
 npm install
-Run Locally
+▶️ Run Locally
 bash
 Copy code
 npm run dev
-Open the application in your browser:
+Open in your browser:
 
 arduino
 Copy code
 http://localhost:5173
-Build for Production
+🏗️ Build for Production
 bash
 Copy code
 npm run build
-Deployment
-This project is deployed on Netlify.
-Every push to the main branch triggers an automatic redeployment.
+🌍 Deployment
+The project is deployed on Netlify.
+Every push to the main branch triggers an automatic redeploy 🔁
 
-Project Status
-Active
+📌 Project Status
+Active ✅
 
-Author
+👤 Author
 Akhil Rasamalla
